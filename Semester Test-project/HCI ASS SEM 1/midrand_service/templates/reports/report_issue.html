@@ -1,0 +1,49 @@
+{% extends 'base.html' %}
+
+{% block title %}COJ e-Services | Report Problem{% endblock %}
+
+{% block content %}
+
+<div class="card shadow border-0">
+    <div class="card-body p-4">
+
+        <h2 class="fw-bold mb-3">Report a Service Delivery Problem</h2>
+        <p class="text-muted">
+            Use this form to report water supply issues or electricity outages in Midrand.
+        </p>
+
+        <form>
+
+            <div class="mb-3">
+                <label class="form-label fw-semibold">Select Problem Type</label>
+                <select class="form-select">
+                    <option selected disabled>Choose service type</option>
+                    <option>Water Outage</option>
+                    <option>Burst Pipe</option>
+                    <option>No Water Pressure</option>
+                    <option>Electricity Outage</option>
+                    <option>Transformer Fault</option>
+                    <option>Street Lights Not Working</option>
+                </select>
+            </div>
+
+            <div class="mb-3">
+                <label class="form-label fw-semibold">Location / Suburb</label>
+                <input type="text" class="form-control" placeholder="Enter location (e.g. Midrand, Ivory Park)">
+            </div>
+
+            <div class="mb-3">
+                <label class="form-label fw-semibold">Description</label>
+                <textarea class="form-control" rows="5" placeholder="Describe the issue in detail..."></textarea>
+            </div>
+
+            <button type="submit" class="btn coj-btn-yellow w-100">
+                Submit Complaint
+            </button>
+
+        </form>
+
+    </div>
+</div>
+
+{% endblock %}

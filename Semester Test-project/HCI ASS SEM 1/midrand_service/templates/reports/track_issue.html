@@ -1,0 +1,36 @@
+{% extends 'base.html' %}
+
+{% block title %}COJ e-Services | Track Complaint{% endblock %}
+
+{% block content %}
+
+<div class="card shadow border-0">
+    <div class="card-body p-4">
+
+        <h2 class="fw-bold mb-3">Track Complaint Status</h2>
+        <p class="text-muted">
+            Enter your reference number to check the progress of your complaint.
+        </p>
+
+        <form>
+
+            <div class="mb-3">
+                <label class="form-label fw-semibold">Reference Number</label>
+                <input type="text" class="form-control" placeholder="e.g. COJ-MID-2026-001">
+            </div>
+
+            <button type="submit" class="btn btn-dark w-100">
+                Track Status
+            </button>
+
+        </form>
+
+        <hr>
+
+        <h5 class="fw-bold">Current Status:</h5>
+        <p class="text-success fw-semibold">Pending / In Progress / Resolved</p>
+
+    </div>
+</div>
+
+{% endblock %}

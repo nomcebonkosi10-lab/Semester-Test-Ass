@@ -1,0 +1,42 @@
+{% extends 'base.html' %}
+
+{% block title %}COJ e-Services | Home{% endblock %}
+
+{% block content %}
+
+<div class="text-center">
+    <h1 class="fw-bold">City of Johannesburg e-Services</h1>
+    <p class="lead text-muted">
+        Report and track water supply problems and electricity outages in Johannesburg.
+    </p>
+</div>
+
+<div class="row mt-5 g-4">
+
+    <div class="col-md-6">
+        <div class="card shadow-sm border-0">
+            <div class="card-body">
+                <h4 class="coj-card-title">Report a Problem</h4>
+                <p class="text-muted">
+                    Submit water or electricity service delivery issues and receive a reference number.
+                </p>
+                <a href="/reports/report/" class="btn coj-btn-yellow w-100">Report Issue</a>
+            </div>
+        </div>
+    </div>
+
+    <div class="col-md-6">
+        <div class="card shadow-sm border-0">
+            <div class="card-body">
+                <h4 class="coj-card-title">Track Complaint Status</h4>
+                <p class="text-muted">
+                    Track your complaint using your reference number and receive updates.
+                </p>
+                <a href="/reports/track/" class="btn btn-dark w-100">Track Status</a>
+            </div>
+        </div>
+    </div>
+
+</div>
+
+{% endblock %}
